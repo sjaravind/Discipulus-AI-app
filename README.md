@@ -2,7 +2,7 @@
 
 **Discipulus** is a modern, AI-powered student productivity app designed to optimize your workflow based on your current energy levels. It goes beyond simple task list management by integrating AI-driven scheduling and decision support.
 
-![Discipulus Dashboard](https://github.com/sjaravind/Discipulus-AI-app/raw/main/screenshot-dashboard.png) *(Placeholder: Update with actual screenshot after push)*
+
 
 ## ✨ Key Features
 
