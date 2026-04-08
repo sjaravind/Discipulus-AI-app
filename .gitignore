@@ -1,0 +1,25 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.env
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.bak
+
+# Project Specific
+.gemini/
+.system_generated/
+browser_recordings/
